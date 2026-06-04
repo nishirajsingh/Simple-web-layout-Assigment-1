@@ -1,0 +1,90 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Mona Sans", sans-serif;
+}
+.title{
+    font-weight: 700;
+}
+.header{
+    position: sticky;
+    top:0;
+    background-color: white;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+}
+.signin a{
+    padding: 10px;
+    background-color: rgb(25, 63, 214);
+    border-radius: 5px;
+    text-decoration: none;
+    color:white;
+}
+.hero{
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url("https://github.com/StartBootstrap/startbootstrap-landing-page/blob/master/src/assets/img/bg-masthead.jpg?raw=true");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+}
+.hero-text{
+    font-size: 40px;
+    color: white;
+}
+.search input{
+    border-radius: 5px;
+    width: 600px;
+    padding: 20px;
+    border: 0;
+}
+.search button{
+    cursor: pointer;
+    margin: -10px;
+    border: 0;
+    color: white;
+    background-color: rgb(25, 63, 214);
+    border-radius:0px 5px 5px 0px;
+    padding: 20px;
+}
+.search input:focus{
+    outline: 0;
+}
+.main{
+    padding: 80px 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.main-card{
+    gap:10px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.main-card img{
+    width: 100px;
+}
+.main-card p{
+    text-align: center;
+}
+.hero-section{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+}
+
